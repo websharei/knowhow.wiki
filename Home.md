@@ -1,1 +1,1 @@
-Welcome to the kownhow wiki!
+Welcome to the knowhow wiki!
