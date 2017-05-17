@@ -29,9 +29,9 @@
   ```
   $ git checkout -b feature/new
   ```
-* local에서 feature/new라는 기존 히스토리와 상관 없는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
+* local에서 feature/blank라는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
   ```
-  $ git checkout --orphan feature/new
+  $ git checkout --orphan feature/blank
   $ git rm -rf 
   ```
 * local에 있는 branch 목록 보기
