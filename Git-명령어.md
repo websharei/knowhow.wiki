@@ -29,6 +29,11 @@
   ```
   $ git checkout -b feature/new
   ```
+* local에서 feature/new라는 기존 히스토리와 상관 없는 비어있는 branch를 만들서 이동하기
+  ```
+  $ git checkout --orphan feature/new
+  $ git rm -rf 
+  ```
 * local에 있는 branch 목록 보기
   ```
   $ git branch -l
