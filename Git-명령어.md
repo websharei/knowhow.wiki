@@ -21,6 +21,10 @@
   ```
   $ git push origin feature/new
   ```
+* local에 있는 feature/new라는 branch를 remote로 강제로 저장하기
+  ```
+  $ git push origin feature/new -f
+  ```
 * local에서 feature/new라는 새로운 branch 만들기
   ```
   $ git branch feature/new
