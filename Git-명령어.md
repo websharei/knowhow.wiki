@@ -38,6 +38,7 @@
   $ git checkout --orphan feature/new
   $ git rm -rf 
   ```
+<!-- http://gitlab2.uit.nhncorp.com/hello/event -->
 * local에 있는 branch 목록 보기
   ```
   $ git branch -l
