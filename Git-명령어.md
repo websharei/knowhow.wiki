@@ -36,7 +36,7 @@
 * local에서 feature/new라는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
   ```
   $ git checkout --orphan feature/new
-  $ git rm -rf 
+  $ git rm -rf .
   ```
 <!-- http://gitlab2.uit.nhncorp.com/hello/event -->
 * local에 있는 branch 목록 보기
