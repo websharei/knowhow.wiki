@@ -76,7 +76,7 @@
 
 # Git 맞춤 구성 
 
-* remote URL 변경하기
+* 기존 remote URL를 새로운 remote URL로 변경하기
 ```bash
 $ git remote -v
 # 기존 remote URL 확인하기
@@ -95,7 +95,7 @@ $ git push origin master
 # 새로운 remote로 저장하기
 ```
 
-* remote의 모든 commit, tags, branches 복제하기
+* 기존 remote의 모든 commit, tags, branches를 새로운 remote로 복제하기
 
 ```bash
 $ git clone --mirror http://github.com/…/mirror.git
