@@ -106,14 +106,14 @@ $ git remote -v
 origin  http://github.com/…/change.git (fetch)
 origin  http://github.com/…/change.git (push)
 
-$ git remote set-url origin https://github.com/…/change.git
-# 기존 remote URL를 다른 remote URL로 변경
+$ git remote set-url origin https://github.com/…/changed.git
+# 기존 remote URL를 새로운 remote URL로 변경하기
 
 $ git remote -v
-# 변경된 remote URL 확인
+# 새로운 remote URL 확인하기
 origin https://github.com/…/changed.git (fetch)
 origin https://github.com/…/changed.git (push)
 
 $ git push origin master
-# 로컬에 있는 Branch(master)를 의 원격 저장소로 저장
+# 새로운 remote로 저장하기
 ```
