@@ -76,18 +76,18 @@
 
 # Git 맞춤 구성 
 
-* 기존 remote URL를 새로운 remote URL로 변경하기
+* 기존 remote를 새로운 remote로 변경하기
 ```bash
 $ git remote -v
-# 기존 remote URL 확인하기
+# 기존 remote 확인하기
 origin  http://github.com/…/change.git (fetch)
 origin  http://github.com/…/change.git (push)
 
 $ git remote set-url origin https://github.com/…/changed.git
-# 기존 remote URL를 새로운 remote URL로 변경하기
+# 기존 remote를 새로운 remote로 변경하기
 
 $ git remote -v
-# 새로운 remote URL 확인하기
+# 새로운 remote 확인하기
 origin https://github.com/…/changed.git (fetch)
 origin https://github.com/…/changed.git (push)
 
