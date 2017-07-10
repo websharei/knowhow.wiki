@@ -95,6 +95,25 @@ $ cd ..
 $ rm -r mirror.git
 # remote 미러 복제본 폴더 삭제하기
 
-$ git clone https://oss.navercorp.com/UITDEV/mirrored.git 
+$ git clone http://github.com/…/mirrored.git
 # 새로 만든 remote 복제본 만들기
+```
+
+
+```bash
+$ git remote -v
+# 기존 remote URL 확인하기
+origin  http://gitlab2.uit.nhncorp.com/example.git (fetch)
+origin  http://gitlab2.uit.nhncorp.com/example.git (push)
+
+$ git remote set-url origin https://oss.navercorp.com/UITDEV/…git
+# 기존 GitLab의 원격 저장소 URL를 OSS 원격 저장소 URL로 변경
+
+$ git remote -v
+# 변경된 OSS의 원격 저장소 URL 확인
+origin  https://oss.navercorp.com/UIDEV/example.git (fetch)
+origin  https://oss.navercorp.com/UIDEV/example.git (push)
+
+$ git push origin develop
+# 로컬에 있는 Branch(develop)를 OSS의 원격 저장소로 저장
 ```
