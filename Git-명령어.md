@@ -103,17 +103,17 @@ $ git clone http://github.com/…/mirrored.git
 ```bash
 $ git remote -v
 # 기존 remote URL 확인하기
-origin  http://gitlab2.uit.nhncorp.com/example.git (fetch)
-origin  http://gitlab2.uit.nhncorp.com/example.git (push)
+origin  http://github.com/example.git (fetch)
+origin  http://github.com/example.git (push)
 
-$ git remote set-url origin https://oss.navercorp.com/UITDEV/…git
+$ git remote set-url origin https://github.com/…/git
 # 기존 GitLab의 원격 저장소 URL를 OSS 원격 저장소 URL로 변경
 
 $ git remote -v
 # 변경된 OSS의 원격 저장소 URL 확인
-origin  https://oss.navercorp.com/UIDEV/example.git (fetch)
-origin  https://oss.navercorp.com/UIDEV/example.git (push)
+origin https://github.com/…/example.git (fetch)
+origin https://github.com/…/example.git (push)
 
 $ git push origin develop
-# 로컬에 있는 Branch(develop)를 OSS의 원격 저장소로 저장
+# 로컬에 있는 Branch(develop)를 의 원격 저장소로 저장
 ```
