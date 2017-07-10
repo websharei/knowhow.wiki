@@ -99,21 +99,21 @@ $ git clone http://github.com/…/mirrored.git
 # 새로 만든 remote 복제본 만들기
 ```
 
-
+* remote URL 변경하기
 ```bash
 $ git remote -v
 # 기존 remote URL 확인하기
-origin  http://github.com/example.git (fetch)
-origin  http://github.com/example.git (push)
+origin  http://github.com/…/change.git (fetch)
+origin  http://github.com/…/change.git (push)
 
-$ git remote set-url origin https://github.com/…/git
-# 기존 GitLab의 원격 저장소 URL를 OSS 원격 저장소 URL로 변경
+$ git remote set-url origin https://github.com/…/change.git
+# 기존 remote URL를 다른 remote URL로 변경
 
 $ git remote -v
-# 변경된 OSS의 원격 저장소 URL 확인
-origin https://github.com/…/example.git (fetch)
-origin https://github.com/…/example.git (push)
+# 변경된 remote URL 확인
+origin https://github.com/…/changed.git (fetch)
+origin https://github.com/…/changed.git (push)
 
-$ git push origin develop
-# 로컬에 있는 Branch(develop)를 의 원격 저장소로 저장
+$ git push origin master
+# 로컬에 있는 Branch(master)를 의 원격 저장소로 저장
 ```
