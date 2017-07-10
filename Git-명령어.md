@@ -73,7 +73,27 @@
   ```bash
   $ git push origin :feature/new
   ```
+
 # Git 맞춤 구성 
+
+* remote URL 변경하기
+```bash
+$ git remote -v
+# 기존 remote URL 확인하기
+origin  http://github.com/…/change.git (fetch)
+origin  http://github.com/…/change.git (push)
+
+$ git remote set-url origin https://github.com/…/changed.git
+# 기존 remote URL를 새로운 remote URL로 변경하기
+
+$ git remote -v
+# 새로운 remote URL 확인하기
+origin https://github.com/…/changed.git (fetch)
+origin https://github.com/…/changed.git (push)
+
+$ git push origin master
+# 새로운 remote로 저장하기
+```
 
 * 저장소의 모든 참조 복제하기(commit, tags, branches)
 ```bash
@@ -97,23 +117,4 @@ $ rm -r mirror.git
 
 $ git clone http://github.com/…/mirrored.git
 # 새로 만든 remote 복제본 만들기
-```
-
-* remote URL 변경하기
-```bash
-$ git remote -v
-# 기존 remote URL 확인하기
-origin  http://github.com/…/change.git (fetch)
-origin  http://github.com/…/change.git (push)
-
-$ git remote set-url origin https://github.com/…/changed.git
-# 기존 remote URL를 새로운 remote URL로 변경하기
-
-$ git remote -v
-# 새로운 remote URL 확인하기
-origin https://github.com/…/changed.git (fetch)
-origin https://github.com/…/changed.git (push)
-
-$ git push origin master
-# 새로운 remote로 저장하기
 ```
