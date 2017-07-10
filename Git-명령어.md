@@ -95,7 +95,7 @@ $ git push origin master
 # 새로운 remote로 저장하기
 ```
 
-* remote의 commit, tags, branches 복제하기
+* remote의 모든 commit, tags, branches 복제하기
 ```bash
 $ git clone --mirror http://github.com/…/mirror.git
 # remote 미러 복제본 만들기
