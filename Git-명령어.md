@@ -99,7 +99,7 @@ $ git push origin master
 
 ```bash
 $ git clone --mirror http://github.com/…/mirror.git
-# 기존 remote의 미러 복제본 local로 복사하기
+# 기존 remote의 미러 복제본을 local로 복사하기
 
 $ cd mirror.git
 # 기존 remote 미러 복제본 디렉터리로 이동하기
@@ -114,7 +114,7 @@ $ cd ..
 # 상위 디렉터리로 이동하기
 
 $ rm -r mirror.git
-# 기존 remote 미러 복제본 local에서 삭제하기
+# 기존 remote 미러 복제본을 local에서 삭제하기
 
 $ git clone http://github.com/…/mirrored.git
 # 새로운 remote의 모든 내용을 local로 복사하기
