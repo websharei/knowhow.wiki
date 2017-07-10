@@ -104,10 +104,10 @@ $ cd mirror.git
 # remote 미러 복제본 디렉토리로 이동하기
 
 $ git remote set-url --push origin http://github.com/…/mirrored.git
-# remote 미러 복제본의 저장 위치를 새로 만든 remote로 설정하기
+# remote 미러 복제본의 저장 위치를 새로운 remote로 설정하기
 
 $ git push --mirror
-# remote 미러 복제본을 새로 만든 remote로 저장하기
+# remote 미러 복제본을 새로운 remote로 저장하기
 
 $ cd ..
 # 상위 폴더로 이동하기
@@ -116,5 +116,5 @@ $ rm -r mirror.git
 # remote 미러 복제본 폴더 삭제하기
 
 $ git clone http://github.com/…/mirrored.git
-# 새로 만든 remote 복제본 만들기
+# 새로운 remote 복제본 만들기
 ```
