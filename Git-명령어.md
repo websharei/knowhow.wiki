@@ -1,4 +1,4 @@
-# Git 설정
+# Git 글로벌 설정
 * 사용자 이름, 메일주소 설정
   ```bash
    $ git config --global user.name <username>
