@@ -1,10 +1,10 @@
-# Git 글로벌 설정
-* 사용자 이름, 메일주소 설정
+# Git 설정
+* 사용자 이름, 메일주소 글로벌 설정
   ```bash
    $ git config --global user.name <username>
    $ git config --global user.email <mailaddress>
   ```
-* 설정 목록 확인
+* 글로벌 설정 목록 확인
   ```bash
    $ git config --global --list
   ```
