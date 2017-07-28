@@ -7,22 +7,6 @@
   ```
   > snippingtool
   ```
-* 지정한 몇 초 뒤에 컴퓨터 재부팅
-  ```
-  > shutdown -r -t 0
-  ```
-* 지정한 몇 초 뒤에 컴퓨터 종료
-  ```
-  > shutdown -s -t 0
-  ```
-* 화면 잠그기
-  ```
-  > rundll32 user32 LockWorkStation
-  ```
-* IP 구성 
-  ```
-  > cmd /k ipconfig /all
-  ```
 * 계산기
   ```
   > calc
@@ -44,4 +28,22 @@
 * 프로그램 제거 또는 변경
   ```
   > appwiz.cpl
+  ```
+
+## Windows 기타
+* 지정한 몇 초 뒤에 컴퓨터 재부팅
+  ```
+  > shutdown -r -t 0
+  ```
+* 지정한 몇 초 뒤에 컴퓨터 종료
+  ```
+  > shutdown -s -t 0
+  ```
+* 화면 잠그기
+  ```
+  > rundll32 user32 LockWorkStation
+  ```
+* IP 구성 
+  ```
+  > cmd /k ipconfig /all
   ```
