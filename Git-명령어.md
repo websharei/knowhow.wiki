@@ -59,9 +59,13 @@
   ```bash
   $ git branch -m feature/new feature/main
   ```
-* local에서 만든 feature/new라는 branch 삭제
+* local에서 만든 feature/new라는 branch 삭제(Merge 하지 않은 branch는 삭제되지 않는다)
   ```bash
   $ git branch -d feature/new
+  ```
+* local에서 만든 feature/new라는 branch, Merge 여부에 상관없이 강제 삭제
+  ```bash
+  $ git branch -D feature/new
   ```
 
 * remote에 있는 feature/new라는 branch 삭제
