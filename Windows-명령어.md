@@ -31,7 +31,7 @@
   ```
 * 네트워크 및 공유 센터
   ```
-  > control.exe /name Microsoft.NetworkAndSharingCenter
+  > control /name Microsoft.NetworkAndSharingCenter
   ```
 ## Windows 기타
 * 지정한 몇 초 뒤에 컴퓨터 재부팅
