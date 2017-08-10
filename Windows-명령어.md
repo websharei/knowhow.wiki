@@ -50,3 +50,7 @@
   ```
   > cmd /k ipconfig /all
   ```
+* Windows 정보
+  ```
+  > winver
+  ```
