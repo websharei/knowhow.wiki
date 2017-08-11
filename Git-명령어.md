@@ -12,6 +12,12 @@
   ```bash
    $ git config --global --list
   ```
+# Git 도구
+* 마지막 커밋 수정하기
+  ```bash
+   $ git commit --amend
+  ```
+
 # Git Branch
 * remote에 있는 feature/new라는 branch를 local로 다운받기
   ```bash
