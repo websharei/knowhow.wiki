@@ -13,6 +13,10 @@
    $ git config --global --list
   ```
 # Git 도구
+* 브랜치와 HEAD가 몇 달동안 커밋한 모든 기록 보기
+  ```bash
+   $ git reflog
+  ```
 * 마지막 커밋 수정하기
   ```bash
    $ git commit --amend
