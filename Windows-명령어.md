@@ -15,10 +15,11 @@
   ```bash
   > taskmgr
   ```
-* Windows 모바일 센터(랩톱에서만 사용 가능)
+* Windows 모바일 센터(랩톱에서만 사용 가능)  
   ```bash
   > mblctr
   ```
+  ![image](https://user-images.githubusercontent.com/10431663/29344802-501cab70-8275-11e7-990a-e32dcf6dae7f.png)
 
 ## Windows 제어판
 * 제어판 열기
