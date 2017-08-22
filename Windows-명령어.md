@@ -3,6 +3,8 @@
   ```
   > mrt
   ```
+  ![image](https://user-images.githubusercontent.com/10431663/29546380-0f2ab06c-872f-11e7-8ad4-becadbbda75f.png)
+
 * 캡처 도구
   ```
   > snippingtool
@@ -19,6 +21,8 @@
   ```bash
   > taskmgr
   ```
+  ![image](https://user-images.githubusercontent.com/10431663/29546416-526b66d2-872f-11e7-90a4-a850a99599ed.png)
+
 * Windows 모바일 센터(랩톱에서만 사용 가능)  
   ```bash
   > mblctr
