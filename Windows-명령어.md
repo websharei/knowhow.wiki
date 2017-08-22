@@ -23,6 +23,12 @@
   ```
   <img src="https://user-images.githubusercontent.com/10431663/29546370-f68c7068-872e-11e7-857f-3434774e33b2.png" width="107">
 
+* 시스템 구성
+  ```
+  > msconfig
+  ```
+  <img src="https://user-images.githubusercontent.com/10431663/29551713-05070afc-874f-11e7-8d41-baa55a2f8008.png" width="340">
+
 * 작업 관리자
   ```bash
   > taskmgr
