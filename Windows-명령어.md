@@ -3,6 +3,8 @@
   ```
   > mspaint
   ```
+  <img src="https://user-images.githubusercontent.com/10431663/29549956-10a4eec8-8746-11e7-9e54-e1d2efe0ca72.png" width="512">
+
 * 캡처 도구
   ```
   > snippingtool
