@@ -22,6 +22,11 @@
   ```
   ![image](https://user-images.githubusercontent.com/10431663/29546416-526b66d2-872f-11e7-90a4-a850a99599ed.png)
 
+* 장치 및 프린터
+  ```bash
+  > control /name Microsoft.DevicesAndPrinters
+  ```
+
 * Windows 모바일 센터(랩톱에서만 사용 가능)  
   ```bash
   > mblctr
