@@ -1,5 +1,5 @@
 ## Windows 기본 애플리케이션
-* 컴퓨터 속성
+* 컴퓨터 정보 보기
   ```
   > control /name Microsoft.System
   ```
