@@ -9,13 +9,13 @@
   ```
   > snippingtool
   ```
-  ![image](https://user-images.githubusercontent.com/10431663/29546352-e2eb7504-872e-11e7-94bd-78f7188fed29.png)
+  <img src="https://user-images.githubusercontent.com/10431663/29546352-e2eb7504-872e-11e7-94bd-78f7188fed29.png" width="242">
 
 * 원격 데스크톱 연결
   ```
   > mstsc
   ```
-  ![image](https://user-images.githubusercontent.com/10431663/29549609-380b73b2-8744-11e7-8ace-bbfae45f032c.png)
+  <img src="https://user-images.githubusercontent.com/10431663/29549609-380b73b2-8744-11e7-8ace-bbfae45f032c.png" width="2442">
 
 * 계산기
   ```
