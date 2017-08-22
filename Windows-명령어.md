@@ -15,21 +15,11 @@
   ```
   ![image](https://user-images.githubusercontent.com/10431663/29546370-f68c7068-872e-11e7-857f-3434774e33b2.png)
 
-* 컴퓨터 정보 보기
-  ```
-  > control /name Microsoft.System
-  ```
-
 * 작업 관리자
   ```bash
   > taskmgr
   ```
   ![image](https://user-images.githubusercontent.com/10431663/29546416-526b66d2-872f-11e7-90a4-a850a99599ed.png)
-
-* 장치 및 프린터
-  ```bash
-  > control /name Microsoft.DevicesAndPrinters
-  ```
 
 * Windows 모바일 센터(랩톱에서만 사용 가능)  
   ```bash
@@ -56,10 +46,22 @@
   ```
   > appwiz.cpl
   ```
+
 * 네트워크 및 공유 센터
   ```
   > control /name Microsoft.NetworkAndSharingCenter
   ```
+
+* 컴퓨터 정보 보기
+  ```
+  > control /name Microsoft.System
+  ```
+
+* 장치 및 프린터
+  ```bash
+  > control /name Microsoft.DevicesAndPrinters
+  ```
+
 ## Windows 기타
 * 지정한 몇 초 뒤에 컴퓨터 재부팅
   ```
