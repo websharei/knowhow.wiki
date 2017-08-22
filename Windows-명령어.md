@@ -21,7 +21,7 @@
   ```
   > calc
   ```
-  ![image](https://user-images.githubusercontent.com/10431663/29546370-f68c7068-872e-11e7-857f-3434774e33b2.png)
+  <img src="https://user-images.githubusercontent.com/10431663/29546370-f68c7068-872e-11e7-857f-3434774e33b2.png" width="107">
 
 * 작업 관리자
   ```bash
