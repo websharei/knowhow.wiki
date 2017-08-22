@@ -1,9 +1,8 @@
 ## Windows 기본 애플리케이션
-* 악성 소프트웨어 제거 도구
+* 컴퓨터 속성
   ```
-  > mrt
+  > control /name Microsoft.System
   ```
-  ![image](https://user-images.githubusercontent.com/10431663/29546380-0f2ab06c-872f-11e7-8ad4-becadbbda75f.png)
 
 * 캡처 도구
   ```
@@ -28,6 +27,12 @@
   > mblctr
   ```
   ![image](https://user-images.githubusercontent.com/10431663/29344802-501cab70-8275-11e7-990a-e32dcf6dae7f.png)
+
+* 악성 소프트웨어 제거 도구
+  ```
+  > mrt
+  ```
+  ![image](https://user-images.githubusercontent.com/10431663/29546380-0f2ab06c-872f-11e7-8ad4-becadbbda75f.png)
 
 ## Windows 제어판
 * 제어판 열기
