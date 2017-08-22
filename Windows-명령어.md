@@ -1,9 +1,8 @@
 ## Windows 기본 애플리케이션
-* 컴퓨터 정보 보기
+* 그림판 
   ```
-  > control /name Microsoft.System
+  > mspaint
   ```
-
 * 캡처 도구
   ```
   > snippingtool
@@ -15,6 +14,11 @@
   > calc
   ```
   ![image](https://user-images.githubusercontent.com/10431663/29546370-f68c7068-872e-11e7-857f-3434774e33b2.png)
+
+* 컴퓨터 정보 보기
+  ```
+  > control /name Microsoft.System
+  ```
 
 * 작업 관리자
   ```bash
