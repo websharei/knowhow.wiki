@@ -15,7 +15,7 @@
   ```
   > mstsc
   ```
-  <img src="https://user-images.githubusercontent.com/10431663/29549609-380b73b2-8744-11e7-8ace-bbfae45f032c.png" width="2442">
+  <img src="https://user-images.githubusercontent.com/10431663/29549609-380b73b2-8744-11e7-8ace-bbfae45f032c.png" width="242">
 
 * 계산기
   ```
