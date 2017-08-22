@@ -7,10 +7,14 @@
   ```
   > snippingtool
   ```
+  ![image](https://user-images.githubusercontent.com/10431663/29546352-e2eb7504-872e-11e7-94bd-78f7188fed29.png)
+
 * 계산기
   ```
   > calc
   ```
+  ![image](https://user-images.githubusercontent.com/10431663/29546370-f68c7068-872e-11e7-857f-3434774e33b2.png)
+
 * 작업 관리자
   ```bash
   > taskmgr
