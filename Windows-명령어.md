@@ -1,4 +1,9 @@
 ## Windows 기본 애플리케이션
+* 화상 키보드
+  ```
+  > osk
+  ```
+  <img src="https://user-images.githubusercontent.com/10431663/29868642-bbc80f22-8dba-11e7-946b-597e667e0cf8.png" width="414">
 * 그림판 
   ```
   > mspaint
