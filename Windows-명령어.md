@@ -57,7 +57,7 @@
   ```
   > control
   ```
- <img src="https://user-images.githubusercontent.com/10431663/30239247-3934db40-9593-11e7-91d8-b9356590a8f1.png" width="513">
+  <img src="https://user-images.githubusercontent.com/10431663/30239247-3934db40-9593-11e7-91d8-b9356590a8f1.png" width="513">
 
 * Windows 업데이트
   ```
