@@ -52,6 +52,12 @@
   ```
   <img src="https://user-images.githubusercontent.com/10431663/29546380-0f2ab06c-872f-11e7-8ad4-becadbbda75f.png" width="303">
 
+* 디스크 관리
+  ```
+  > diskmgmt.msc
+  ```
+
+
 ## Windows 제어판
 * 제어판 열기
   ```
