@@ -1,0 +1,31 @@
+<!--
+| Element | Purpose | Example |
+|---|---|---|
+| `<a>` | 
+-->
+
+## Sections
+### `<body>`  
+- Example:
+```html
+<!DOCTYPE HTML>
+<html>
+ <head> <title>Steve Hill’s Home Page</title> </head>
+ <body> <p>Hard Trance is My Life.</p> </body>
+</html>
+```
+
+### `<article>`
+- Example:
+```html
+<article>
+ <img src="/tumblr_masqy2s5yn1rzfqbpo1_500.jpg" alt="Yellow smiley face with the caption 'masif'">
+ <p>My fave Masif tee so far!</p>
+ <footer>Posted 2 days ago</footer>
+</article>
+<article>
+ <img src="/tumblr_m9tf6wSr6W1rzfqbpo1_500.jpg" alt="">
+ <p>Happy 2nd birthday Masif Saturdays!!!</p>
+ <footer>Posted 3 weeks ago</footer>
+</article>
+```
