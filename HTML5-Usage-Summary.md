@@ -98,6 +98,44 @@
  </footer>
 </article>
 ```
+## Text-level semantics
+### `<a>`: Hyperlinks
+```html
+Visit my <a href="drinks.html">drinks</a> page.
+```
+
+### `<em>`: Stress emphasis  
+```html
+I must say I <em>adore</em> lemonade.
+```
+
+### `<strong>`: Importance
+```html
+This tea is <strong>very hot</strong>.
+```
+
+### `<small>`: Side comments
+```html
+These grapes are made into wine. <small>Alcohol is addictive.</small>
+```
+### `<s>`: Inaccurate text
+```html
+Price: <s>£4.50</s> £2.00!
+```
+
+### `<cite>`: Titles of works
+```html
+The case <cite>Hugo v. Danielle</cite> is relevant here.
+```
+
+### `<g>`: Quotations
+```html
+The judge said <q>You can drink water from the fish tank</q> but advised against it.
+```
+
+### ``: 
+```html
+```
 
 ## 참조 
 - https://www.w3.org/TR/html5/single-page.html
