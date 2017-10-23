@@ -203,7 +203,7 @@ The mixture of apple juice and <u class="spelling">eldeflower</u> juice is very 
 Elderflower cordial, with one <mark>part</mark> cordial to ten <mark>part</mark>s water, stands a<mark>part</mark> from the rest.
 ```
 
-### `<ruby>`, '<rb>', '<rp>', '<rt>', '<rtc>': Ruby annotations
+### `<ruby>`, `<rb>`, `<rp>`, `<rt>`, `<rtc>`: Ruby annotations
 ```html
 <ruby> <rb>OJ <rp>(<rtc><rt>Orange Juice</rtc><rp>)</ruby>
 ```
