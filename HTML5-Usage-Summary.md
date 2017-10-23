@@ -133,8 +133,104 @@ The case <cite>Hugo v. Danielle</cite> is relevant here.
 The judge said <q>You can drink water from the fish tank</q> but advised against it.
 ```
 
-### ``: 
+### `<dfn>`: Defining instance
 ```html
+The term <dfn>organic food</dfn> refers to food produced without synthetic chemicals.
+```
+
+### `<abbr>`: Abbreviations
+```html
+Organic food in Ireland is certified by the <abbr title="Irish Organic Farmers and Growers Association">IOFGA</abbr>.
+```
+
+### `<data>`: Machine-readable equivalent
+```html
+Available starting today! <data value="UPC:022014640201">North Coast Organic Apple Cider</data>
+```
+
+### `<time>`: Machine-readable equivalent of date- or time-related data
+```html
+Available starting on <time datetime="2011-11-12">November 12th</time>!
+```
+
+### `<code>`: 	Computer code
+```html
+The <code>fruitdb</code> program can be used for tracking fruit production.
+```
+
+### `<var>`: Variables
+```html
+If there are <var>n</var> fruit in the bowl, at least <var>n</var>÷2 will be ripe.
+```
+
+### `<samp>`: Computer output
+```html
+The computer said <samp>Unknown error -3</samp>.
+```
+
+### `<kbd>`: User input
+```html
+Hit <kbd>F1</kbd> to continue.
+```
+
+### `<sub>`: Subscripts
+```html
+Water is H<sub>2</sub>O.
+```
+
+### `<sup>`: Superscripts
+```html
+The Hydrogen in heavy water is usually <sup>2</sup>H.
+```
+
+### `<i>`: Alternative voice
+```html
+Lemonade consists primarily of <i>Citrus limon</i>.
+```
+
+### `<b>`: Keywords
+```html
+Take a <b>lemon</b> and squeeze it with a <b>juicer</b>.
+```
+
+### `<u>`: Annotations
+```html
+The mixture of apple juice and <u class="spelling">eldeflower</u> juice is very pleasant.
+```
+
+### `<mark>`: Highlight
+```html
+Elderflower cordial, with one <mark>part</mark> cordial to ten <mark>part</mark>s water, stands a<mark>part</mark> from the rest.
+```
+
+### `<ruby>`, '<rb>', '<rp>', '<rt>', '<rtc>': Ruby annotations
+```html
+<ruby> <rb>OJ <rp>(<rtc><rt>Orange Juice</rtc><rp>)</ruby>
+```
+
+### `<bdi>`: Text directionality isolation
+```html
+The recommended restaurant is <bdi lang="">My Juice Café (At The Beach)</bdi>.
+```
+
+### `<bdo>`: Text directionality formatting
+```html
+The proposal is to write English, but in reverse order. "Juice" would become "<bdo dir=rtl>Juice</bdo>"
+```
+
+### `<span>`: Other
+```html
+In French we call it <span lang="fr">sirop de sureau</span>.
+```
+
+### `<br>`: Line break
+```html
+Simply Orange Juice Company<br>Apopka, FL 32703<br>U.S.A.
+```
+
+### `<wbr>`: Line breaking opportunity
+```html
+www.simply<wbr>orange<wbr>juice.com
 ```
 
 ## 참조 
