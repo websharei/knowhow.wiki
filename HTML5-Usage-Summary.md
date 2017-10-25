@@ -128,7 +128,7 @@ Price: <s>£4.50</s> £2.00!
 The case <cite>Hugo v. Danielle</cite> is relevant here.
 ```
 
-### `<g>`: Quotations
+### `<q>`: Quotations
 ```html
 The judge said <q>You can drink water from the fish tank</q> but advised against it.
 ```
