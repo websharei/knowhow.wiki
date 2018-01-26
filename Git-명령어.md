@@ -17,9 +17,16 @@
   ```bash
    $ git reflog
   ```
+
+# Git Commit
 * 마지막 커밋 수정하기
   ```bash
    $ git commit --amend
+  ```
+
+* 이전 커밋 취소하기
+  ```bash
+   $ git reset --hard @^
   ```
 
 # Git Branch
