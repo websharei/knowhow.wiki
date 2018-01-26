@@ -16,7 +16,6 @@
 * 브랜치와 HEAD가 몇 달동안 커밋한 모든 기록 보기
   ```bash
    $ git reflog
-  ```
 
 # Git Commit
 * 마지막 커밋 수정하기
@@ -24,9 +23,26 @@
    $ git commit --amend
   ```
 
-* 이전 커밋 취소하기
+# Git Reset
+
+* pull, merge 취소하기
+  ```bash
+  $ git reset --hard ORIG_HEAD 
+  ```
+  or
+  ```bash
+  $ git reset --merge ORIG_HEAD
+  #변경 사항 유지할 때
+  ```
+
+* 이전 commit 취소하기
   ```bash
    $ git reset --hard @^
+  ```
+
+* add 취소하기
+  ```bash
+  $ git reset HEAD
   ```
 
 # Git Branch
@@ -96,15 +112,6 @@
 
   ```bash
   $ git push origin :feature/new
-  ```
-* local에서 merge 취소
-  ```bash
-  $ git reset --hard ORIG_HEAD 
-  ```
-  or
-  ```bash
-  $ git reset --merge ORIG_HEAD
-  #변경 사항 유지할 때
   ```
 
 # Git 맞춤 구성 
