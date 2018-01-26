@@ -90,6 +90,15 @@
   ```bash
   $ git push origin :feature/new
   ```
+* local에서 merge 취소
+  ```bash
+  $ git reset --hard ORIG_HEAD 
+  ```
+  or
+  ```bash
+  $ git reset --merge ORIG_HEAD
+  #변경 사항 유지할 때
+  ```
 
 # Git 맞춤 구성 
 
