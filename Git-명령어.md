@@ -112,7 +112,6 @@
   ```
 
 # Git 맞춤 구성 
-
 * 기존 remote를 새로운 remote로 변경하기
 ```bash
 $ git remote -v
@@ -131,9 +130,7 @@ origin https://github.com/…/changed.git (push)
 $ git push origin master
 # 새로운 remote로 저장하기
 ```
-
 * 기존 remote의 모든 commit, tags, branches를 새로운 remote로 복제하기
-
 ```bash
 $ git clone --mirror http://github.com/…/mirror.git
 # 기존 remote의 미러 복제본을 local로 복사하기
