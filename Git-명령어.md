@@ -24,7 +24,6 @@
   ```
 
 # Git Reset
-
 * pull, merge 취소하기
   ```bash
   $ git reset --hard ORIG_HEAD 
@@ -34,12 +33,10 @@
   $ git reset --merge ORIG_HEAD
   #변경 사항 유지할 때
   ```
-
 * 이전 commit 취소하기
   ```bash
    $ git reset --hard @^
   ```
-
 * add 취소하기
   ```bash
   $ git reset HEAD
