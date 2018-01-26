@@ -29,6 +29,7 @@
   $ git reset --hard ORIG_HEAD 
   ```
   or
+
   ```bash
   $ git reset --merge ORIG_HEAD
   #변경 사항 유지할 때
