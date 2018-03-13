@@ -238,4 +238,4 @@ www.simply<wbr>orange<wbr>juice.com
 ```
 
 ## 참조 
-- https://www.w3.org/TR/html5/single-page.html
+- https://www.w3.org/TR/html52/single-page.html
