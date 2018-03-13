@@ -11,7 +11,7 @@
 <!DOCTYPE HTML>
 <html>
 <head>
-	<title>Steve Hill’s Home Page</title>
+<title>Steve Hill’s Home Page</title>
 </head>
 <body>
 	<p>Hard Trance is My Life.</p>
