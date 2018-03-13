@@ -10,8 +10,12 @@
 ```html
 <!DOCTYPE HTML>
 <html>
- <head> <title>Steve Hill’s Home Page</title> </head>
- <body> <p>Hard Trance is My Life.</p> </body>
+<head>
+	<title>Steve Hill’s Home Page</title>
+</head>
+<body>
+	<p>Hard Trance is My Life.</p>
+</body>
 </html>
 ```
 
@@ -19,14 +23,14 @@
 - Example:
 ```html
 <article>
- <img src="/tumblr_masqy2s5yn1rzfqbpo1_500.jpg" alt="Yellow smiley face with the caption 'masif'">
- <p>My fave Masif tee so far!</p>
- <footer>Posted 2 days ago</footer>
+	<img src="/tumblr_masqy2s5yn1rzfqbpo1_500.jpg" alt="Yellow smiley face with the caption 'masif'">
+	<p>My fave Masif tee so far!</p>
+	<footer>Posted 2 days ago</footer>
 </article>
 <article>
- <img src="/tumblr_m9tf6wSr6W1rzfqbpo1_500.jpg" alt="">
- <p>Happy 2nd birthday Masif Saturdays!!!</p>
- <footer>Posted 3 weeks ago</footer>
+	<img src="/tumblr_m9tf6wSr6W1rzfqbpo1_500.jpg" alt="">
+	<p>Happy 2nd birthday Masif Saturdays!!!</p>
+	<footer>Posted 3 weeks ago</footer>
 </article>
 ```
 
@@ -35,12 +39,12 @@
 ```html
 <h1>Biography</h1>
 <section>
- <h1>The facts</h1>
- <p>1500+ shows, 14+ countries</p>
+	<h1>The facts</h1>
+	<p>1500+ shows, 14+ countries</p>
 </section>
 <section>
- <h1>2010/2011 figures per year</h1>
- <p>100+ shows, 8+ countries</p>
+	<h1>2010/2011 figures per year</h1>
+	<p>100+ shows, 8+ countries</p>
 </section>
 ```
 
@@ -48,11 +52,11 @@
 - Example:
 ```html
 <nav>
- <ul>
-  <li><a href="/">Home</a>
-  <li><a href="/biog.html">Bio</a>
-  <li><a href="/discog.html">Discog</a>
- </ul>
+	<ul>
+		<li><a href="/">Home</a>
+		<li><a href="/biog.html">Bio</a>
+		<li><a href="/discog.html">Discog</a>
+	</ul>
 </nav>
 ```
 
@@ -79,11 +83,11 @@
 - Example:
 ```html
 <article>
- <header>
-  <h1>Hard Trance is My Life</h1>
-  <p>By DJ Steve Hill and Technikal</p>
- </header>
- <p>The album with the amusing punctuation has red artwork.</p>
+	<header>
+		<h1>Hard Trance is My Life</h1>
+		<p>By DJ Steve Hill and Technikal</p>
+	</header>
+	<p>The album with the amusing punctuation has red artwork.</p>
 </article>
 ```
 
@@ -91,11 +95,11 @@
 - Example:
 ```html
 <article>
- <h1>Hard Trance is My Life</h1>
- <p>The album with the amusing punctuation has red artwork.</p>
- <footer>
-  <p>Artists: DJ Steve Hill and Technikal</p>
- </footer>
+	<h1>Hard Trance is My Life</h1>
+	<p>The album with the amusing punctuation has red artwork.</p>
+	<footer>
+		<p>Artists: DJ Steve Hill and Technikal</p>
+	 </footer>
 </article>
 ```
 ## Text-level semantics
