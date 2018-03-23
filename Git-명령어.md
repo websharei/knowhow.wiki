@@ -1,8 +1,8 @@
 # Git 설정
 * 사용자 이름, 메일주소 글로벌 설정하기
   ```bash
-   $ git config --global user.name <username>
-   $ git config --global user.email <mailaddress>
+   git config --global user.name <username>
+   git config --global user.email <mailaddress>
   ```
 * 편집기 설정하기
   ```bash
@@ -10,139 +10,139 @@
   ```
 * 글로벌 설정 목록 확인하기
   ```bash
-   $ git config --global --list
+   git config --global --list
   ```
 # Git 도구
 * 브랜치와 HEAD가 몇 달동안 커밋한 모든 기록 보기
   ```bash
-   $ git reflog
+   git reflog
 
 # Git Commit
 * 마지막 커밋 수정하기
   ```bash
-   $ git commit --amend
+   git commit --amend
   ```
 
 # Git Reset
 * pull, merge 취소하기
   ```bash
-  $ git reset --hard ORIG_HEAD 
+  git reset --hard ORIG_HEAD 
   ```
   or
 
   ```bash
-  $ git reset --merge ORIG_HEAD
+  git reset --merge ORIG_HEAD
   #변경 사항 유지할 때
   ```
 * 이전 commit 취소하기
   ```bash
-   $ git reset --hard @^
+   git reset --hard @^
   ```
 * add 취소하기
   ```bash
-  $ git reset HEAD
+  git reset HEAD
   ```
 
 # Git Branch
 * remote에 있는 feature/new라는 branch를 local로 다운받기
   ```bash
-  $ git checkout feature/new
+  git checkout feature/new
   ```
 * local에 있는 feature/new라는 branch 업데이트 하기
   ```bash
-  $ git pull origin feature/new
+  git pull origin feature/new
   ```
 * local에 있는 feature/new라는 branch를 remote로 저장하기
   ```bash
-  $ git push origin feature/new
+  git push origin feature/new
   ```
 * local에 있는 feature/new라는 branch를 remote로 강제로 저장하기
   ```bash
-  $ git push origin feature/new -f
+  git push origin feature/new -f
   ```
 * local에서 feature/new라는 새로운 branch 만들기
   ```bash
-  $ git branch feature/new
+  git branch feature/new
   ```
 * local에서 feature/new라는 새로운 branch를 만들면서 이동하기
   ```bash
-  $ git checkout -b feature/new
+  git checkout -b feature/new
   ```
 * local에서 feature/new라는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
   ```bash
-  $ git checkout --orphan feature/new
-  $ git rm -rf .
+  git checkout --orphan feature/new
+  git rm -rf .
   ```
 <!-- http://gitlab2.uit.nhncorp.com/hello/event -->
 * local에 있는 branch 목록 보기
   ```bash
-  $ git branch -l
+  git branch -l
   ```
 * remote에 있는 branch 목록 보기
   ```bash
-  $ git branch -r
+  git branch -r
   ```
 * local, remote에 있는 모든 branch 목록 보기
   ```bash
-  $ git branch -a
+  git branch -a
   ```
 * local에서 이전 remote branch 목록 최신화 하기
   ```bash
-  $ git fetch -p
+  git fetch -p
   ```
 * local에서 feature/new라는 branch를 feature/main이라는 branch로 이름 변경하기
   ```bash
-  $ git branch -m feature/new feature/main
+  git branch -m feature/new feature/main
   ```
 * local에서 만든 feature/new라는 branch 삭제 하기: Merge 하지 않은 branch는 삭제되지 않는다
   ```bash
-  $ git branch -d feature/new
+  git branch -d feature/new
   ```
 * local에서 만든 feature/new라는 branch 강제 삭제 하기: Merge 여부에 상관없이 branch를 강제 삭제한다
   ```bash
-  $ git branch -D feature/new
+  git branch -D feature/new
   ```
 * remote에 있는 feature/new라는 branch 삭제
   ```bash
-  $ git push --delete origin feature/new
+  git push --delete origin feature/new
   ```
   or
 
   ```bash
-  $ git push origin :feature/new
+  git push origin :feature/new
   ```
 
 # Git 맞춤 구성 
 * 기존 remote를 새로운 remote로 변경하기
 ```bash
-$ git remote -v
+git remote -v
 # 기존 remote 확인하기
 origin  http://github.com/…/change.git (fetch)
 origin  http://github.com/…/change.git (push)
 
-$ git remote set-url origin https://github.com/…/changed.git
+git remote set-url origin https://github.com/…/changed.git
 # 기존 remote를 새로운 remote로 변경하기
 
-$ git remote -v
+git remote -v
 # 새로운 remote 확인하기
 origin https://github.com/…/changed.git (fetch)
 origin https://github.com/…/changed.git (push)
 
-$ git push origin master
+git push origin master
 # 새로운 remote로 저장하기
 ```
 * 기존 remote의 모든 commit, tags, branches를 새로운 remote로 복제하기
 ```bash
-$ git clone --mirror http://github.com/…/mirror.git
+git clone --mirror http://github.com/…/mirror.git
 # 기존 remote의 미러 복제본을 local로 복사하기
 
 $ cd mirror.git
 # 기존 remote 미러 복제본 디렉터리로 이동하기
 
-$ git remote set-url --push origin http://github.com/…/mirrored.git
+git remote set-url --push origin http://github.com/…/mirrored.git
 # 기존 remote 미러 복제본의 저장 위치를 새로운 remote로 설정하기
 
-$ git push --mirror
+git push --mirror
 # 기존 remote 미러 복제본을 새로운 remote로 저장하기
 
 $ cd ..
@@ -151,6 +151,6 @@ $ cd ..
 $ rm -r mirror.git
 # 기존 remote 미러 복제본을 local에서 삭제하기
 
-$ git clone http://github.com/…/mirrored.git
+git clone http://github.com/…/mirrored.git
 # 새로운 remote의 모든 내용을 local로 복사하기
 ```
