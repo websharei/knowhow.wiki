@@ -27,3 +27,23 @@
 ```jsx
 <span style={{backgroundColor: "rgba(63, 180, 255, 0.4)"}}></span>
 ```
+
+## \<style\>
+- html
+```html
+<style>
+.carousel_item {
+	min-width: 683px;
+}
+</style>
+```
+
+- jsx
+```jsx
+<style>{`
+.carousel_item {
+	min-width: 683px;
+}
+`}
+</style>
+```
