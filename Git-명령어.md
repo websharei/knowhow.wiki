@@ -23,7 +23,7 @@
    git config --global --list
   
    #로컬 설정
-   git config --global --list
+   git config --local --list
   ```
 
 
