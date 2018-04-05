@@ -14,7 +14,7 @@
   #글로벌 설정
   git config --global core.editor <editor>
 
-  #로컬설정
+  #로컬 설정
   git config --local core.editor <editor>
   ```
 * 설정 목록 확인하기
