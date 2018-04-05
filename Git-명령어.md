@@ -12,10 +12,20 @@
   ```bash
    git config --global --list
   ```
-# Git 도구
-* 브랜치와 HEAD가 몇 달동안 커밋한 모든 기록 보기
-  ```bash
-   git reflog
+
+# Git 기초
+* 기존 디렉토리를 Git 저장소로 만들기
+	```bash
+	git init
+	```
+* README.md라는 파일 추적하기
+	```bash
+	git add README.md
+	```
+* README.md 라는 파일이 추가되었는지 상태 확인하기
+	```bash
+	git status
+	```
 
 # Git Commit
 * 메시지+커밋하기
@@ -120,6 +130,13 @@
   ```bash
   git push origin :feature/new
   ```
+
+# Git 도구
+* 브랜치와 HEAD에서 몇 달동안 커밋한 모든 기록 보기
+
+	```bash
+	git reflog
+	```
 
 # Git 맞춤 구성 
 * 기존 remote를 새로운 remote로 변경하기
