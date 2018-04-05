@@ -18,9 +18,13 @@
    git reflog
 
 # Git Commit
-* 커밋하기
+* 메시지+커밋하기
 	```bash
-	git commit
+	git commit -m "initial project version"
+	```
+* 저장소 파일 모두+메시지+커밋하기
+	```bash
+	git commit -a -m  "conflict resolved"
 	```
 * 마지막 커밋 메시지 수정하기
   ```bash
