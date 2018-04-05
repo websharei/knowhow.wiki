@@ -1,17 +1,31 @@
 # Git 설정
-* 사용자 이름, 메일주소 글로벌 설정하기
+* 사용자 이름, 메일주소 설정하기
   ```bash
+   #글로벌 설정
    git config --global user.name <username>
    git config --global user.email <mailaddress>
+
+   #로컬 설정
+   git config --local user.name <username> 
+   git config --local user.email <mailaddress>
   ```
 * 편집기 설정하기
   ```bash
-   $ config --global core.editor <editor>
+  #글로벌 설정
+  git config --global core.editor <editor>
+
+  #로컬설정
+  git config --local core.editor <editor>
   ```
-* 글로벌 설정 목록 확인하기
+* 설정 목록 확인하기
   ```bash
+   #글로벌 설정
+   git config --global --list
+  
+   #로컬 설정
    git config --global --list
   ```
+
 
 # Git 기초
 * 기존 디렉토리를 Git 저장소로 만들기
