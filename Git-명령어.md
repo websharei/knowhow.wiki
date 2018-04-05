@@ -18,9 +18,14 @@
    git reflog
 
 # Git Commit
-* 마지막 커밋 수정하기
+* 커밋하기
+	```bash
+	git commit
+	```
+* 마지막 커밋 메시지 수정하기
   ```bash
-   git commit --amend
+   git commit --amend #마지막 커밋 메시지 편집기로 열기
+   git push origin feature/new -f #push를 했을 경우 마지막 커밋 메시지 remote에 강제로 덮어쓰기
   ```
 
 # Git Reset
