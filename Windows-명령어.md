@@ -57,6 +57,11 @@
   > diskmgmt.msc
   ```
 
+* 문자표
+  ```
+  > charmap
+  ```
+  ![image](https://user-images.githubusercontent.com/10431663/38405609-aa1c5420-39ab-11e8-95a6-e1c45b65ded6.png)
 
 ## Windows 제어판
 * 제어판 열기
