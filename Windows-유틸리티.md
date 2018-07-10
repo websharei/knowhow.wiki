@@ -2,6 +2,8 @@
   - Windows의 고급 설정을 간단하게 변경할 수 있게 해주는 프로그램
   - 참고: https://winaero.com/comment.php?comment.news.1836
   - 다운로드: https://winaero.com/download.php?view.1796
+![image](https://user-images.githubusercontent.com/10431663/42510598-55c0349e-848a-11e8-9732-a8c55992b997.png)
+
 ## Process Explorer: Windows 프로세스 관리 도구
   - Windows에서 폴더나 파일이름을 변경 또는 삭제할 때 사용중이라고 뜨면 이부분에 관련된 프로세스를 찾아 강제 종료할 수 있게 도와줍니다(실행시 관리자 권한으로 실행해야함).
   - 참고: http://wafe.kr/entry/what-process-lock-file
