@@ -1,5 +1,5 @@
 ## Winaero Tweaker
-  - Windows의 고급 설정을 간단하게 변경할 수 있게 해주는 프로그램
+  - Windows의 고급 설정을 간단하게 변경 및 커스텀마이징 할 수 있게 해줍니다.
   - 참고: https://winaero.com/comment.php?comment.news.1836
   - 다운로드: https://winaero.com/download.php?view.1796
 ![image](https://user-images.githubusercontent.com/10431663/42510598-55c0349e-848a-11e8-9732-a8c55992b997.png)
