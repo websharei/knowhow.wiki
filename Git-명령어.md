@@ -75,7 +75,6 @@
   ```bash
   git reset HEAD
   ```
-
 # Git Branch
 * remote에 있는 feature/new라는 branch를 local로 다운받기
   ```bash
@@ -151,6 +150,54 @@
 	```bash
 	git reflog
 	```
+# Git 수정한 것 되돌리기
+* repository 내 모든 수정 되돌리기
+```bash
+$ cd {repository_root_dir}
+$ git checkout .
+```
+
+* 특정 폴더 아래의 모든 수정 되돌리기
+```
+$ git checkout {dir}
+```
+
+* 특정 파일의 수정 되돌리기
+```
+$ git checkout {file_name}
+```
+
+* git add 명령으로 stage에 올린 경우
+```
+$ git reset
+```
+
+* git commit을 한 경우 commit 내용을 없애고 이전 상태로 원복
+```
+$ git reset --hard HEAD^
+```
+
+* git commit을 한 경우 commit은 취소하고 commit 했던 내용은 남기고 unstaged 상태로 만들기
+```
+$ git reset HEAD^
+```
+
+* git commit을 한 경우 commit은 취소하고 commit 했던 내용은 남기고 staged 상태로 만들기
+```
+$ git reset --soft HEAD^
+```
+
+* 모든 untracked 파일들을 지우기
+```
+$ git clean -fdx
+```
+
+* git push를 한 경우 remote repository도 이전으로 되돌리기
+```
+$ git reset HEAD^  #local repository에서 commit을 하나 되돌림
+$ git commit -m "..."  #되돌린 것으로 commit
+$ git push origin +master #remote repository를 강제로 revert
+```
 
 # Git 맞춤 구성 
 * 기존 remote를 새로운 remote로 변경하기
