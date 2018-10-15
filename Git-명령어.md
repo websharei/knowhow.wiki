@@ -57,6 +57,10 @@
   ```
 
 # Git Reset
+* add 취소하기
+  ```bash
+  git reset HEAD
+  ```
 * pull, merge 취소하기
   ```bash
   git reset --hard ORIG_HEAD 
@@ -71,10 +75,12 @@
   ```bash
    git reset --hard @^
   ```
-* add 취소하기
+* push 취소하기
   ```bash
-  git reset HEAD
+  git reset HEAD^
+  git push origin <branch> -f
   ```
+
 # Git Branch
 * remote에 있는 feature/new라는 branch를 local로 다운받기
   ```bash
