@@ -252,10 +252,13 @@
   ```
 
 * 추적하지 않는 untracked files 삭제하기
-  ```bash
-  $ git clean -f
-  # untracked 파일 지우기
+```bash
+$ git clean -f
+# untracked 파일 지우기
 
-  $ git clean -fd
-  # untracked 파일 및 디렉터리까지 지우기
-  ```
+$ git clean -fd
+# untracked 파일 및 디렉터리까지 지우기
+
+$ git clean -fd --dry-run
+# untracked 파일 삭제전 미리 확인 하기
+```
