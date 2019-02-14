@@ -159,7 +159,6 @@
 * 아직 끝나지 않은 수정사항을 스택에 잠시 저장했다가 나중에 다시 적용
   ```bash
   $ git stash #하던일 저장하기
-  $ git stash 
   $ git stash list #하던일 저장한 목록보기
   $ git stash pop #최긍네 stash 한것 다시 불러오기(stash list에서 제거됨)
   $ git stash apply stash@{0} #해당 stash 불러오기(stash list에서 유지됨)
