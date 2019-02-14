@@ -159,7 +159,6 @@
   $ git stash clear
   ```
 
-
 # Git Reflog
 * 브랜치와 HEAD에서 몇 달동안 커밋한 모든 기록 보기
   ```bash
@@ -210,65 +209,71 @@
 
 * git push를 한 경우 remote repository도 이전으로 되돌리기
   ```bash
-  $ git reset HEAD^  #local repository에서 commit을 하나 되돌림
-  $ git commit -m "..."  #되돌린 것으로 commit
-  $ git push origin +master #remote repository를 강제로 revert
+  #local repository에서 commit을 하나 되돌림
+  $ git reset HEAD^
+
+  #되돌린 것으로 commit
+  $ git commit -m "..."
+
+  #remote repository를 강제로 revert
+  $ git push origin +master
   ```
 
 # Git 맞춤 구성 
 * 기존 remote를 새로운 remote로 변경하기
   ```bash
-  $ git remote -v
   # 기존 remote 확인하기
+  $ git remote -v
   
   origin http://github.com/…/change.git (fetch)
   origin http://github.com/…/change.git (push)
-  
-  $ git remote set-url origin https://github.com/…/changed.git
+
   # 기존 remote를 새로운 remote로 변경하기
-  
-  git remote -v
+  $ git remote set-url origin https://github.com/…/changed.git
+
   # 새로운 remote 확인하기
+  git remote -v
 
   origin https://github.com/…/changed.git (fetch)
   origin https://github.com/…/changed.git (push)
 
-  $ git push origin master
   # 새로운 remote로 저장하기
+  $ git push origin master
   ```
 
 * 기존 remote의 모든 commit, tags, branches를 새로운 remote로 복제하기
   ```bash
-  $ git clone --mirror http://github.com/…/mirror.git
   # 기존 remote의 미러 복제본을 local로 복사하기
+  $ git clone --mirror http://github.com/…/mirror.git
 
-  $ cd mirror.git
   # 기존 remote 미러 복제본 디렉터리로 이동하기
+  $ cd mirror.git
 
-  $ git remote set-url --push origin http://github.com/…/mirrored.git
   # 기존 remote 미러 복제본의 저장 위치를 새로운 remote로 설정하기
+  $ git remote set-url --push origin http://github.com/…/mirrored.git
 
-  $ git push --mirror
   # 기존 remote 미러 복제본을 새로운 remote로 저장하기
+  $ git push --mirror
 
-  $ cd ..
   # 상위 디렉터리로 이동하기
+  $ cd ..
 
-  $ rm -r mirror.git
   # 기존 remote 미러 복제본을 local에서 삭제하기
+  $ rm -r mirror.git
 
-  $ git clone http://github.com/…/mirrored.git
+  
   # 새로운 remote의 모든 내용을 local로 복사하기
+  $ git clone http://github.com/…/mirrored.git
   ```
 
 * 추적하지 않는 untracked files 삭제하기
   ```bash
-  $ git clean -f
   # untracked 파일 지우기
+  $ git clean -f
 
-  $ git clean -fd
   # untracked 파일 및 디렉터리까지 지우기
+  $ git clean -fd
 
-  $ git clean -fd --dry-run
   # untracked 파일 삭제전 미리 확인 하기
+  $ git clean -fd --dry-run  
   ```
