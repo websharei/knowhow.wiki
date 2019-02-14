@@ -1,3 +1,14 @@
+# 목차
+- [Git 설정](Git-명령어#git-설정)
+- [Git 기초](Git-명령어#git-기초)
+- [Git Commit](Git-명령어#git-commit)
+- [Git Reset](Git-명령어#git-reset)
+- [Git Branch](Git-명령어#git-branch)
+- [Git Stash](#Git-명령어#git-stash)
+- [Git Reflog](#Git-명령어#git-reflog)
+- [Git 수정한 것 되돌리기](#Git-명령어#git-수정한-것-되돌리기)
+- [Git 맞춤 구성](#Git-명령어#git-맞춤-구성)
+
 # Git 설정
 * 사용자 이름, 메일주소 설정하기
   ```bash
@@ -25,7 +36,6 @@
    #로컬 설정
    $ git config --local --list
   ```
-
 
 # Git 기초
 * 기존 디렉토리를 Git 저장소로 만들기
@@ -150,20 +160,23 @@
   $ git push origin :feature/new
   ```
 
-# Git 도구
-* 브랜치와 HEAD에서 몇 달동안 커밋한 모든 기록 보기
-  ```bash
-  $ git reflog
-  ```
+# Git Stash
+> 아직 끝나지 않은 수정사항을 스택에 잠시 저장했다가 나중에 다시 적용
 
-* 아직 끝나지 않은 수정사항을 스택에 잠시 저장했다가 나중에 다시 적용
   ```bash
   $ git stash #하던일 저장하기
   $ git stash list #하던일 저장한 목록보기
-  $ git stash pop #최긍네 stash 한것 다시 불러오기(stash list에서 제거됨)
+  $ git stash pop #최근에 stash 한것 다시 불러오기(stash list에서 제거됨)
   $ git stash apply stash@{0} #해당 stash 불러오기(stash list에서 유지됨)
   $ git stash drop stash@{0} #해당 stash 제거
   $ git stash clear #전체 stash 제거
+  ```
+
+
+# Git Reflog
+* 브랜치와 HEAD에서 몇 달동안 커밋한 모든 기록 보기
+  ```bash
+  $ git reflog
   ```
 
 # Git 수정한 것 되돌리기
