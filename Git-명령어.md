@@ -156,6 +156,7 @@
   $ git stash drop stash@{0}
 
   #전체 stash 제거
+  $ git stash clear
   ```
 
 
