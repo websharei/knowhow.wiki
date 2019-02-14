@@ -12,29 +12,24 @@
 # Git 설정
 * 사용자 이름, 메일주소 설정하기
   ```bash
-   #글로벌 설정
-   $ git config --global user.name <username>
-   $ git config --global user.email <mailaddress>
-
-   #로컬 설정
-   $ git config --local user.name <username> 
-   $ git config --local user.email <mailaddress>
-  ```
-* 편집기 설정하기
-  ```bash
   #글로벌 설정
-  $ git config --global core.editor <editor>
+  $ git config --global user.name <username>
+  $ git config --global user.email <mailaddress>
 
   #로컬 설정
-  $ git config --local core.editor <editor>
+  $ git config --local user.name <username> 
+  $ git config --local user.email <mailaddress>
+  ```
+  
+* 편집기 설정하기
+  ```bash
+  $ git config --global core.editor <editor> #글로벌 설정
+  $ git config --local core.editor <editor> #로컬 설정
   ```
 * 설정 목록 확인하기
   ```bash
-   #글로벌 설정
-   $ git config --global --list
-  
-   #로컬 설정
-   $ git config --local --list
+  $ git config --global --list #글로벌 설정
+  $ git config --local --list #로컬 설정
   ```
 
 # Git 기초
@@ -76,7 +71,7 @@
   #local에서 feature/new라는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
   $ git checkout --orphan feature/new
   $ git rm -rf .
-  
+
   $ git branch -l #local에 있는 branch 목록 보기
   $ git branch -r #remote에 있는 branch 목록 보기  
   $ git branch -a #local, remote에 있는 모든 branch 목록 보기
