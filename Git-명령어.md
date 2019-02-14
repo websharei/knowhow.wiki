@@ -45,112 +45,47 @@
   ```
 
 # Git Commit
-* 메시지+커밋하기
-	```bash
-	$ git commit -m "initial project version"
-	```
-* 저장소 파일 모두+메시지+커밋하기
-	```bash
-	$ git commit -a -m  "conflict resolved"
-	```
-* 마지막 커밋 메시지 수정하기
   ```bash
+  $ git commit -m "initial project version" #메시지+커밋하기
+  $ git commit -a -m  "conflict resolved" #저장소 파일 모두+메시지+커밋하기
+
+  #마지막 커밋 메시지 수정하기
   $ git commit --amend #마지막 커밋 메시지 편집기로 열기
   $ git push origin feature/new -f #push를 했을 경우 마지막 커밋 메시지 remote에 강제로 덮어쓰기
   ```
 
 # Git Reset
-* add 취소하기
   ```bash
-  $ git reset HEAD
-  ```
-* pull, merge 취소하기
-  ```bash
-  $ git reset --hard ORIG_HEAD 
-  ```
-  or
-
-  ```bash
-  $ git reset --merge ORIG_HEAD
-  #변경 사항 유지할 때
-  ```
-* 이전 commit 취소하기
-  ```bash
-  $ git reset --hard @^
-  ```
-* push 취소하기
-  ```bash
-  $ git reset HEAD^
-  $ git push origin <branch> -f
+  $ git reset HEAD #add 취소하기  
+  $ git reset --hard ORIG_HEAD #pull, merge 취소하기  
+  $ git reset --merge ORIG_HEAD #pull, merge 취소하기(변경 사항 유지할 때)
+  $ git reset --hard @^ #이전 commit 취소하기
+  $ git reset HEAD^ #push 취소하기
+  $ git push origin <branch> -f #push 취소하기(branch)
   ```
 
 # Git Branch
-* remote에 있는 feature/new라는 branch를 local로 다운받기
   ```bash
-  $ git checkout feature/new
-  ```
-* local에 있는 feature/new라는 branch 업데이트 하기
-  ```bash
-  $ git pull origin feature/new
-  ```
-* local에 있는 feature/new라는 branch를 remote로 저장하기
-  ```bash
-  $ git push origin feature/new
-  ```
-* local에 있는 feature/new라는 branch를 remote로 강제로 저장하기
-  ```bash
-  $ git push origin feature/new -f
-  ```
-* local에서 feature/new라는 새로운 branch 만들기
-  ```bash
-  $ git branch feature/new
-  ```
-* local에서 feature/new라는 새로운 branch를 만들면서 이동하기
-  ```bash
-  $ git checkout -b feature/new
-  ```
-* local에서 feature/new라는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
-  ```bash
+  $ git checkout feature/new #remote에 있는 feature/new라는 branch를 local로 다운받기
+  $ git pull origin feature/new #local에 있는 feature/new라는 branch 업데이트 하기
+  $ git push origin feature/new #local에 있는 feature/new라는 branch를 remote로 저장하기
+  $ git push origin feature/new -f #local에 있는 feature/new라는 branch를 remote로 강제로 저장하기
+  $ git branch feature/new #local에서 feature/new라는 새로운 branch 만들기
+  $ git checkout -b feature/new #local에서 feature/new라는 새로운 branch를 만들면서 이동하기
+  
+  #local에서 feature/new라는 비어있는 branch를 만들면서 이동한다음 local 파일 삭제하기
   $ git checkout --orphan feature/new
   $ git rm -rf .
-  ```
-<!-- http://gitlab2.uit.nhncorp.com/hello/event -->
-* local에 있는 branch 목록 보기
-  ```bash
-  $ git branch -l
-  ```
-* remote에 있는 branch 목록 보기
-  ```bash
-  $ git branch -r
-  ```
-* local, remote에 있는 모든 branch 목록 보기
-  ```bash
-  $ git branch -a
-  ```
-* local에서 이전 remote branch 목록 최신화 하기
-  ```bash
-  $ git fetch -p
-  ```
-* local에서 feature/new라는 branch를 feature/main이라는 branch로 이름 변경하기
-  ```bash
-  $ git branch -m feature/new feature/main
-  ```
-* local에서 만든 feature/new라는 branch 삭제 하기: Merge 하지 않은 branch는 삭제되지 않는다
-  ```bash
-  $ git branch -d feature/new
-  ```
-* local에서 만든 feature/new라는 branch 강제 삭제 하기: Merge 여부에 상관없이 branch를 강제 삭제한다
-  ```bash
-  $ git branch -D feature/new
-  ```
-* remote에 있는 feature/new라는 branch 삭제
-  ```bash
-  $ git push --delete origin feature/new
-  ```
-  or
-
-  ```bash
-  $ git push origin :feature/new
+  
+  $ git branch -l #local에 있는 branch 목록 보기
+  $ git branch -r #remote에 있는 branch 목록 보기  
+  $ git branch -a #local, remote에 있는 모든 branch 목록 보기
+  $ git fetch -p #local에서 이전 remote branch 목록 최신화 하기
+  $ git branch -m feature/new feature/main #local에서 feature/new라는 branch를 feature/main이라는 branch로 이름 변경하기
+  $ git branch -d feature/new #local에서 만든 feature/new라는 branch 삭제 하기: Merge 하지 않은 branch는 삭제되지 않는다
+  $ git branch -D feature/new #local에서 만든 feature/new라는 branch 강제 삭제 하기: Merge 여부에 상관없이 branch를 강제 삭제한다
+  $ git push --delete origin feature/new #remote에 있는 feature/new라는 branch 삭제
+  $ git push origin :feature/new #remote에 있는 feature/new라는 branch 삭제
   ```
 
 # Git Stash
