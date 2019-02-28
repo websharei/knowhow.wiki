@@ -5,6 +5,8 @@
 - 대괄호로 이동: Ctrl + \<Shift\> + \
 
 ## 보기
+- 사이드바 설정/해제: Ctrl + B
+- 패널 설정/해제: Ctrl + J
 - 출력: Ctrl + Alt + O
 - 문제: Ctrl + \<Shift\> + M
 
