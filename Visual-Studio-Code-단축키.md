@@ -15,5 +15,5 @@
 - Stop Live Server: Alt + C / Alt + C
 
 ## Sync
-- Download Settings: <Shift> + Alt + D
-- Update / Upload Settings: <Shift> + Alt + U
+- Download Settings: \<Shift\> + Alt + D
+- Update / Upload Settings: \<Shift\> + Alt + U
