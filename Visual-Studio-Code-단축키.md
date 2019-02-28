@@ -1,15 +1,15 @@
 ## 보기
 - 출력: Ctrl + Alt + O
-- 문제: Ctrl + <Shift> + M
+- 문제: Ctrl + \<Shift\> + M
 
 ## 편집창
-- 대괄호로 이동: Ctrl + <Shift> + \
+- 대괄호로 이동: Ctrl + \<Shift\> + \
 
 ## Emmet
-- 균형있게(바깥쪽으로): Ctrl + <Shift> + ]
-- 균형있게(안쪽으로): Ctrl + <Shift> + [
+- 균형있게(바깥쪽으로): Ctrl + \<Shift\> + ]
+- 균형있게(안쪽으로): Ctrl + \<Shift\> + [
 - 일치하는 쌍으로 이동 Ctrl + Alt + [
-- 약어로 래핑: Ctrl + <Shift> + A
+- 약어로 래핑: Ctrl + \<Shift\> + A
 
 ## Live Server
 - Stop Live Server: Alt + C / Alt + C
