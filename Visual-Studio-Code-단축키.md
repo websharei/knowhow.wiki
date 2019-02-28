@@ -1,9 +1,12 @@
-## 보기
-- 출력: Ctrl + Alt + O
-- 문제: Ctrl + \<Shift\> + M
+## 탐색기
+- 탐색기에 표시:  \<Shift\> + \<Alt\> + R
 
 ## 편집창
 - 대괄호로 이동: Ctrl + \<Shift\> + \
+
+## 보기
+- 출력: Ctrl + Alt + O
+- 문제: Ctrl + \<Shift\> + M
 
 ## Emmet
 - 균형있게(바깥쪽으로): Ctrl + \<Shift\> + ]
