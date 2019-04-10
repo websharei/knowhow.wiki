@@ -61,6 +61,9 @@
   #마지막 커밋 메시지 편집기로 열기
   $ git commit --amend 
 
+  #사용자 이름, 메일주소가 자동으로 만들어 졌을 때 마지막 커밋 사용자 이름, 메일주소 수정하기
+  $ git commit --amend --reset-author
+
   #push를 했을 경우 마지막 커밋 메시지 remote에 강제로 덮어쓰기
   $ git push origin feature/new -f
   ```
