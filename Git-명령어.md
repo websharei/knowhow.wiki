@@ -263,7 +263,6 @@
 
   # 기존 remote 미러 복제본을 local에서 삭제하기
   $ rm -rf mirror.git
-
   
   # 새로운 remote의 모든 내용을 local로 복사하기
   $ git clone http://github.com/…/mirrored.git
