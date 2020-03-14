@@ -1,3 +1,9 @@
+## CrystalDiskInfo(크리스탈디스크: 하디드스크 검사프로그램)
+  - 하드디스크 관리 및 수명 확인 프로그램입니다.
+  - 참고: https://wjdtmddnjs6788.tistory.com/291
+  - 다운로드: https://crystalmark.info/en/software/crystaldiskinfo/
+![image](https://user-images.githubusercontent.com/10431663/42510598-55c0349e-848a-11e8-9732-a8c55992b997.png)
+
 ## Winaero Tweaker
   - Windows의 고급 설정을 간단하게 변경 및 커스텀마이징 할 수 있게 해줍니다.
   - 참고: https://winaero.com/comment.php?comment.news.1836
