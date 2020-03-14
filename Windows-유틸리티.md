@@ -3,7 +3,7 @@
   - 보통 하드디스크의 수명의 사용 시간은 약 25만 시간.
   - 참고: https://wjdtmddnjs6788.tistory.com/291
   - 다운로드: https://crystalmark.info/en/software/crystaldiskinfo/
-![image](https://user-images.githubusercontent.com/10431663/42510598-55c0349e-848a-11e8-9732-a8c55992b997.png)
+![image](https://user-images.githubusercontent.com/10431663/76676960-06ec1f80-660c-11ea-9973-f6cd1637ed69.png)
 
 ## Winaero Tweaker
   - Windows의 고급 설정을 간단하게 변경 및 커스텀마이징 할 수 있게 해줍니다.
