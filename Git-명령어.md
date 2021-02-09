@@ -83,7 +83,7 @@
   #push 취소하기
   $ git reset HEAD^
 
-  #push 취소하기(branch)
+  #push 취소하기 후 강제로 덮어쓰기 (branch)
   $ git push origin <branch> -f
   ```
 
