@@ -91,7 +91,7 @@
 </article>
 ```
 
-### `footer`
+### `<footer>`
 - Example:
 ```html
 <article>
